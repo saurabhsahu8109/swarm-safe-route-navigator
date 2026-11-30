@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# App runtime cache (graphs, models, generated audio)
+offline_cache/
+*.graphml
+*.pkl
+*.mp3
+*.wav
+
+# Secrets & local config
+.env
+.streamlit/secrets.toml
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
